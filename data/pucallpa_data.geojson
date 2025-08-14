@@ -1,0 +1,105 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Elemento": "Agencia Pucallpa",
+        "Tipo_Elemento": "Agencia",
+        "Latitud": -8.37917,
+        "Longitud": -74.57722,
+        "Radio_metros": 1200,
+        "Color_Borde": "#0000FF",
+        "Color_Relleno": "#0000FF",
+        "Poblacion_Estimada": "300,000",
+        "Poblacion_Estimada_Numerica": 160000, 
+        "Distancia_KM": "0",
+        "Metodos_Transporte": "Centro principal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-74.57722, -8.37917]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Elemento": "Distrito de Callería (Pucallpa)",
+        "Tipo_Elemento": "Distrito",
+        "Latitud": -8.385,
+        "Longitud": -74.550,
+        "Radio_metros": 900,
+        "Color_Borde": "#0000FF",
+        "Color_Relleno": "#0000FF",
+        "Poblacion_Estimada": "120,000",
+        "Poblacion_Estimada_Numerica": 65000, 
+        "Distancia_KM": "3.5",
+        "Metodos_Transporte": "Mototaxi, colectivos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-74.550, -8.385]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Elemento": "Distrito de Manantay (Pucallpa)",
+        "Tipo_Elemento": "Distrito",
+        "Latitud": -8.380,
+        "Longitud": -74.600,
+        "Radio_metros": 700,
+        "Color_Borde": "#0000FF",
+        "Color_Relleno": "#0000FF",
+        "Poblacion_Estimada": "90,000",
+        "Poblacion_Estimada_Numerica": 48000, 
+        "Distancia_KM": "5.0",
+        "Metodos_Transporte": "Mototaxi, bote"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-74.600, -8.380]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Elemento": "Distrito de Campo Verde (Pucallpa)",
+        "Tipo_Elemento": "Distrito",
+        "Latitud": -8.500,
+        "Longitud": -74.700,
+        "Radio_metros": 500,
+        "Color_Borde": "#0000FF",
+        "Color_Relleno": "#0000FF",
+        "Poblacion_Estimada": "40,000",
+        "Poblacion_Estimada_Numerica": 22000, 
+        "Distancia_KM": "20.0",
+        "Metodos_Transporte": "Colectivos, mototaxi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-74.700, -8.500]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Elemento": "Puerto Callao (Zona) (Pucallpa)",
+        "Tipo_Elemento": "Comunidad",
+        "Latitud": -8.290,
+        "Longitud": -74.580,
+        "Radio_metros": 200,
+        "Color_Borde": "#0000FF",
+        "Color_Relleno": "#0000FF",
+        "Poblacion_Estimada": "15,000",
+        "Poblacion_Estimada_Numerica": 8000, 
+        "Distancia_KM": "10.0",
+        "Metodos_Transporte": "Bote, mototaxi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-74.580, -8.290]
+      }
+    }
+  ]
+}

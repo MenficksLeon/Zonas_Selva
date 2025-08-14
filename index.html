@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa de Densidad de Población</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="mapid"></div>
+
+    <div class="map-overlay top-left">
+        <div class="map-overlay-inner">
+            <label for="city-select">Filtrar por Ciudad:</label>
+            <select id="city-select">
+                <option value="">Vista General</option>
+                <option value="Iquitos">Iquitos</option>
+                <option value="Tarapoto">Tarapoto</option>
+                <option value="Pucallpa">Pucallpa</option>
+            </select>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

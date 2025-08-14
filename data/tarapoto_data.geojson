@@ -1,0 +1,105 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Elemento": "Agencia Tarapoto",
+        "Tipo_Elemento": "Agencia",
+        "Latitud": -6.48833,
+        "Longitud": -76.36889,
+        "Radio_metros": 900,
+        "Color_Borde": "#008000",
+        "Color_Relleno": "#008000",
+        "Poblacion_Estimada": "200,000",
+        "Poblacion_Estimada_Numerica": 105000, 
+        "Distancia_KM": "0",
+        "Metodos_Transporte": "Centro principal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-76.36889, -6.48833]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Elemento": "Distrito La Banda de Shilcayo (Tarapoto)",
+        "Tipo_Elemento": "Distrito",
+        "Latitud": -6.475,
+        "Longitud": -76.350,
+        "Radio_metros": 500,
+        "Color_Borde": "#00FF00",
+        "Color_Relleno": "#00FF00",
+        "Poblacion_Estimada": "50,000",
+        "Poblacion_Estimada_Numerica": 27000, 
+        "Distancia_KM": "3.0",
+        "Metodos_Transporte": "Mototaxi, a pie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-76.350, -6.475]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Elemento": "Distrito de Morales (Tarapoto)",
+        "Tipo_Elemento": "Distrito",
+        "Latitud": -6.460,
+        "Longitud": -76.380,
+        "Radio_metros": 400,
+        "Color_Borde": "#00FF00",
+        "Color_Relleno": "#00FF00",
+        "Poblacion_Estimada": "40,000",
+        "Poblacion_Estimada_Numerica": 21000, 
+        "Distancia_KM": "2.0",
+        "Metodos_Transporte": "Mototaxi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-76.380, -6.460]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Elemento": "Pueblo Juan Guerra (Tarapoto)",
+        "Tipo_Elemento": "Comunidad",
+        "Latitud": -6.550,
+        "Longitud": -76.300,
+        "Radio_metros": 200,
+        "Color_Borde": "#00FF00",
+        "Color_Relleno": "#00FF00",
+        "Poblacion_Estimada": "10,000",
+        "Poblacion_Estimada_Numerica": 5500, 
+        "Distancia_KM": "10.0",
+        "Metodos_Transporte": "Mototaxi, colectivos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-76.300, -6.550]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Elemento": "Pueblo Cacatachi (Tarapoto)",
+        "Tipo_Elemento": "Comunidad",
+        "Latitud": -6.390,
+        "Longitud": -76.370,
+        "Radio_metros": 200,
+        "Color_Borde": "#00FF00",
+        "Color_Relleno": "#00FF00",
+        "Poblacion_Estimada": "8,000",
+        "Poblacion_Estimada_Numerica": 4300, 
+        "Distancia_KM": "15.0",
+        "Metodos_Transporte": "Mototaxi, autobús"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-76.370, -6.390]
+      }
+    }
+  ]
+}

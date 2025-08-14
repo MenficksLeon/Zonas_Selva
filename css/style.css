@@ -1,0 +1,62 @@
+body { margin: 0; padding: 0; }
+#mapid { height: 100vh; width: 100vw; } /* Ocupa el 100% del viewport */
+
+/* Estilos para el overlay del filtro de ciudad */
+.map-overlay {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    z-index: 1000; /* Asegura que esté por encima del mapa */
+}
+
+.map-overlay.top-left {
+    top: 10px;
+    left: 10px;
+}
+
+.map-overlay-inner label, .map-overlay-inner select {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Estilos para la leyenda (el "termómetro") */
+.info.legend {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    line-height: 18px;
+    color: #555;
+    text-align: left;
+    min-width: 200px; /* Ancho mínimo para que quepan las etiquetas */
+    max-width: 280px; /* Ancho máximo para evitar que sea muy ancha */
+}
+.info.legend h4 {
+    margin: 0 0 10px; /* Más espacio debajo del título */
+    color: #333;
+}
+/* Estilo para la barra de gradiente (el "termómetro") */
+.info.legend .gradient-bar {
+    height: 20px; /* Altura de la barra del gradiente */
+    width: 100%; /* Ocupa todo el ancho disponible */
+    margin-bottom: 5px; /* Espacio debajo de la barra */
+    /* IMPORTANTE: ESTE GRADIENTE DEBE COINCIDIR CON LOS COLORES DEFINIDOS EN js/script.js */
+    background: linear-gradient(to right, #87CEEB, #00BFFF, #FFA500, #FF8C00, #FF4500, #FF0000, #B22222, #8B0000, #690000);
+    border: 1px solid #000; /* Borde para el termómetro */
+}
+
+/* Estilo para las etiquetas numéricas de la leyenda */
+.info.legend .labels {
+    width: 100%;
+    display: flex; /* Para alinear los límites del gradiente */
+    justify-content: space-between; /* Espacia los elementos uniformemente */
+    margin-top: 5px; /* Espacio encima de las etiquetas */
+    font-size: 0.8em; /* Fuente ligeramente más pequeña para que quepa */
+    padding: 0 5px; /* Añade un pequeño padding a los lados para evitar que se peguen a los bordes */
+}
+/* Estilo para cada etiqueta individual dentro de .labels */
+.info.legend .labels span {
+    white-space: nowrap; /* Evita que el texto de las etiquetas se rompa en varias líneas */
+}

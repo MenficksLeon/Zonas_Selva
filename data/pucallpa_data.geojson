@@ -10,16 +10,14 @@
         "Longitud": -74.57722,
         "Radio_metros": 1200,
         "Color_Borde": "#0000FF",
-        "Color_Relleno": "#0000FF",
-        "Poblacion_Estimada": "300,000",
-        "Poblacion_Estimada_Numerica": 160000, 
+        "Color_RellenO": "#0000FF",
+        "Poblacion_Total_Centro": 398082,
+        "Poblacion_Estimada": "398,082",
+        "Poblacion_Estimada_Numerica": 149281,
         "Distancia_KM": "0",
         "Metodos_Transporte": "Centro principal"
       },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-74.57722, -8.37917]
-      }
+      "geometry": { "type": "Point", "coordinates": [-74.57722, -8.37917] }
     },
     {
       "type": "Feature",
@@ -31,15 +29,12 @@
         "Radio_metros": 900,
         "Color_Borde": "#0000FF",
         "Color_Relleno": "#0000FF",
-        "Poblacion_Estimada": "120,000",
-        "Poblacion_Estimada_Numerica": 65000, 
+        "Poblacion_Estimada": "172,052",
+        "Poblacion_Estimada_Numerica": 64520,
         "Distancia_KM": "3.5",
         "Metodos_Transporte": "Mototaxi, colectivos"
       },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-74.550, -8.385]
-      }
+      "geometry": { "type": "Point", "coordinates": [-74.550, -8.385] }
     },
     {
       "type": "Feature",
@@ -50,56 +45,47 @@
         "Longitud": -74.600,
         "Radio_metros": 700,
         "Color_Borde": "#0000FF",
-        "Color_Relleno": "#0000FF",
-        "Poblacion_Estimada": "90,000",
-        "Poblacion_Estimada_Numerica": 48000, 
+        "Color_RellenO": "#0000FF",
+        "Poblacion_Estimada": "107,364",
+        "Poblacion_Estimada_Numerica": 40262,
         "Distancia_KM": "5.0",
         "Metodos_Transporte": "Mototaxi, bote"
       },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-74.600, -8.380]
-      }
+      "geometry": { "type": "Point", "coordinates": [-74.600, -8.380] }
     },
     {
       "type": "Feature",
       "properties": {
-        "Elemento": "Distrito de Campo Verde (Pucallpa)",
+        "Elemento": "Yarinacocha (Pucallpa)",
         "Tipo_Elemento": "Distrito",
-        "Latitud": -8.500,
-        "Longitud": -74.700,
-        "Radio_metros": 500,
+        "Latitud": -8.360,
+        "Longitud": -74.580,
+        "Radio_metros": 800,
         "Color_Borde": "#0000FF",
-        "Color_Relleno": "#0000FF",
-        "Poblacion_Estimada": "40,000",
-        "Poblacion_Estimada_Numerica": 22000, 
-        "Distancia_KM": "20.0",
-        "Metodos_Transporte": "Colectivos, mototaxi"
+        "Color_RellenO": "#0000FF",
+        "Poblacion_Estimada": "118,666",
+        "Poblacion_Estimada_Numerica": 44500,
+        "Distancia_KM": "2.0",
+        "Metodos_Transporte": "Mototaxi, bote"
       },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-74.700, -8.500]
-      }
+      "geometry": { "type": "Point", "coordinates": [-74.580, -8.360] }
     },
     {
       "type": "Feature",
       "properties": {
-        "Elemento": "Puerto Callao (Zona) (Pucallpa)",
+        "Elemento": "Comunidad (Ejemplo Ucayali)",
         "Tipo_Elemento": "Comunidad",
-        "Latitud": -8.290,
-        "Longitud": -74.580,
+        "Latitud": -8.390,
+        "Longitud": -74.600,
         "Radio_metros": 200,
         "Color_Borde": "#0000FF",
-        "Color_Relleno": "#0000FF",
-        "Poblacion_Estimada": "15,000",
-        "Poblacion_Estimada_Numerica": 8000, 
-        "Distancia_KM": "10.0",
+        "Color_RellenO": "#0000FF",
+        "Poblacion_Estimada": "10,000",
+        "Poblacion_Estimada_Numerica": 3750,
+        "Distancia_KM": "5.0",
         "Metodos_Transporte": "Bote, mototaxi"
       },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-74.580, -8.290]
-      }
+      "geometry": { "type": "Point", "coordinates": [-74.600, -8.390] }
     }
   ]
 }

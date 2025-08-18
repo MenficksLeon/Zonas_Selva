@@ -8,18 +8,16 @@
         "Tipo_Elemento": "Agencia",
         "Latitud": -3.74917,
         "Longitud": -73.25389,
-        "Radio_metros": 1200, 
+        "Radio_metros": 1200,
         "Color_Borde": "#0000FF",
         "Color_Relleno": "#0000FF",
-        "Poblacion_Estimada": "280,000", 
-        "Poblacion_Estimada_Numerica": 150000, 
+        "Poblacion_Total_Centro": 475970,
+        "Poblacion_Estimada": "475,970",
+        "Poblacion_Estimada_Numerica": 178489,
         "Distancia_KM": "0",
         "Metodos_Transporte": "Centro principal"
       },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-73.25389, -3.74917]
-      }
+      "geometry": { "type": "Point", "coordinates": [-73.25389, -3.74917] }
     },
     {
       "type": "Feature",
@@ -31,15 +29,12 @@
         "Radio_metros": 500,
         "Color_Borde": "#FF0000",
         "Color_Relleno": "#FF0000",
-        "Poblacion_Estimada": "60,000", 
-        "Poblacion_Estimada_Numerica": 32000, 
+        "Poblacion_Estimada": "71,005",
+        "Poblacion_Estimada_Numerica": 26627,
         "Distancia_KM": "2.5",
         "Metodos_Transporte": "Mototaxi, a pie"
       },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-73.245, -3.755]
-      }
+      "geometry": { "type": "Point", "coordinates": [-73.245, -3.755] }
     },
     {
       "type": "Feature",
@@ -51,15 +46,12 @@
         "Radio_metros": 900,
         "Color_Borde": "#FF0000",
         "Color_Relleno": "#FF0000",
-        "Poblacion_Estimada": "100,000",
-        "Poblacion_Estimada_Numerica": 55000, 
+        "Poblacion_Estimada": "152,555",
+        "Poblacion_Estimada_Numerica": 57208,
         "Distancia_KM": "8.0",
         "Metodos_Transporte": "Mototaxi, autobús"
       },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-73.280, -3.780]
-      }
+      "geometry": { "type": "Point", "coordinates": [-73.280, -3.780] }
     },
     {
       "type": "Feature",
@@ -71,15 +63,12 @@
         "Radio_metros": 700,
         "Color_Borde": "#FF0000",
         "Color_Relleno": "#FF0000",
-        "Poblacion_Estimada": "80,000",
-        "Poblacion_Estimada_Numerica": 42000, 
+        "Poblacion_Estimada": "88,908",
+        "Poblacion_Estimada_Numerica": 33341,
         "Distancia_KM": "4.2",
         "Metodos_Transporte": "Mototaxi, bote (puerto)"
       },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-73.250, -3.733]
-      }
+      "geometry": { "type": "Point", "coordinates": [-73.250, -3.733] }
     },
     {
       "type": "Feature",
@@ -92,14 +81,11 @@
         "Color_Borde": "#FF0000",
         "Color_Relleno": "#FF0000",
         "Poblacion_Estimada": "8,000",
-        "Poblacion_Estimada_Numerica": 4500, 
+        "Poblacion_Estimada_Numerica": 3000,
         "Distancia_KM": "15.0",
         "Metodos_Transporte": "Bote, mototaxi"
       },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-73.340, -3.810]
-      }
+      "geometry": { "type": "Point", "coordinates": [-73.340, -3.810] }
     }
   ]
 }

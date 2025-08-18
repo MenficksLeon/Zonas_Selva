@@ -110,25 +110,39 @@ function loadGeoJSON(filePath, agencyName) {
                     // Contenido del popup
                     let popupContent = `<b>${element.Elemento}:</b><br>`;
                     if (element.Tipo_Elemento === "Agencia") {
-                        popupContent += `La gran puerta amazónica. Mayor población femenina en la selva, mercado vibrante.<br><b>Centro de operaciones.</b><br>`;
+                        popupContent += `<b>Centro de operaciones.</b><br>`;
+
+                         if (element.Poblacion_Total_Centro) {
+                             popupContent += `Población Total Ciudad <b>${element.Poblacion_Total_Centro.toLocaleString('es-PE')}</b><br>`;
+                        }
+
+                        if (element.Poblacion_Estimada) {
+                             popupContent += `Población Total Estimada: <b>${element.Poblacion_Estimada.toLocaleString('es-PE')}</b><br>`;
+                        }
+
                         if (element.Poblacion_Estimada_Numerica) {
-                             popupContent += `Población Femenina Total (>18): <b>${element.Poblacion_Estimada_Numerica.toLocaleString('es-PE')}</b><br>`;
+                             popupContent += `Población Femenina Total Estimada (>18): <b>${element.Poblacion_Estimada_Numerica.toLocaleString('es-PE')}</b><br>`;
                         }
                     } else {
-                        popupContent += `Potencial: Zona con actividad comercial.<br>`;
+                        popupContent += `<b>Potencial Zona con actividad comercial.</b><br>`;
+
+                        if (element.Poblacion_Estimada) {
+                             popupContent += `Población Total Estimada: <b>${element.Poblacion_Estimada.toLocaleString('es-PE')}</b><br>`;
+                        }
+
                         if (element.Poblacion_Estimada_Numerica) {
-                            popupContent += `Población Femenina (>18): <b>${element.Poblacion_Estimada_Numerica.toLocaleString('es-PE')}</b><br>`;
+                            popupContent += `Población Femenina Total Estimada (>18): <b>${element.Poblacion_Estimada_Numerica.toLocaleString('es-PE')}</b><br>`;
+                        }
+                        
+                        if (element.Distancia_KM) {
+                        popupContent += `Distancia al centro: ${element.Distancia_KM} km.<br>`;
+                        }
+                        if (element.Metodos_Transporte) {
+                        popupContent += `Métodos de transporte: ${element.Metodos_Transporte}.`;
                         }
                     }
 
-                    if (element.Distancia_KM) {
-                        popupContent += `Distancia al centro: ${element.Distancia_KM} km.<br>`;
-                    }
-                    if (element.Metodos_Transporte) {
-                        popupContent += `Métodos de transporte: ${element.Metodos_Transporte}.`;
-                    }
                     layerElement.bindPopup(popupContent);
-
                     return layerElement;
                 }
             });
